@@ -15,16 +15,28 @@ Le novità sono raggruppate per MAJOR.MINOR e, all’interno, per data di pubbli
 1.0 (dall’11 novembre 2026)
 ---------------------------
 
-Prossimo aggiornamento
-~~~~~~~~~~~~~~~~~~~~~~
+26 novembre 2026
+~~~~~~~~~~~~~~~~
+
+- **Link a YouTube:** i collegamenti ai video e al canale YouTube si aprono ora in una nuova scheda, così la pagina degli appunti resta aperta.
+
+24 novembre 2026
+~~~~~~~~~~~~~~~~
 
 - **Audio:** in tutti gli esempi accordi e linee suonano ora con un piano elettrico dal suono morbido al posto della chitarra sintetizzata. Note, tempi, basso e batteria non cambiano.
+
+23 novembre 2026
+~~~~~~~~~~~~~~~~
+
+- **Tema scuro:** spartiti, circolo delle quinte e armature di chiave ora si leggono anche con il tema scuro, con l'inchiostro chiaro sul fondo scuro.
+- **Menu laterale richiudibile:** su computer e tablet il nuovo pulsante nell'intestazione, accanto a quello del tema, nasconde il menu a sinistra e lascia al contenuto tutta la larghezza; lo stesso pulsante lo riapre. La scelta resta valida passando da una pagina all'altra.
+
+22 novembre 2026
+~~~~~~~~~~~~~~~~
+
 - :doc:`12-ritmo-sviluppo`: rimandi alla nuova pagina «Ritmo melodico» degli Appunti di Pratica e allo strumento Ritmi, nelle sezioni sullo spostamento ritmico e sul passaggio alla pratica.
 - :doc:`glossario`: nuove voci emiolia, poliritmia e spostamento ritmico.
 - :doc:`5-accordi`: nella sezione «Sesta o settima?» il primo esempio mostrava per errore gli accordi minori del secondo; ora mostra C6, C6/A e Am7, come dice il testo. Grazie a massiale per la segnalazione.
-- **Tema scuro:** spartiti, circolo delle quinte e armature di chiave ora si leggono anche con il tema scuro, con l'inchiostro chiaro sul fondo scuro.
-- **Menu laterale richiudibile:** su computer e tablet il nuovo pulsante nell'intestazione, accanto a quello del tema, nasconde il menu a sinistra e lascia al contenuto tutta la larghezza; lo stesso pulsante lo riapre. La scelta resta valida passando da una pagina all'altra.
-- **Link a YouTube:** i collegamenti ai video e al canale YouTube si aprono ora in una nuova scheda, così la pagina degli appunti resta aperta.
 
 21 novembre 2026
 ~~~~~~~~~~~~~~~~
