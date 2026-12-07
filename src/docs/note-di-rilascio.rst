@@ -8,6 +8,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 1.0 (dall’11 novembre 2026)
 ---------------------------
 
+7 dicembre 2026
+~~~~~~~~~~~~~~~
+
+- **Navigazione:** nella barra in alto c'è il collegamento al nuovo volume, gli `Appunti di Storia della Chitarra Jazz <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io>`__.
+
 26 novembre 2026
 ~~~~~~~~~~~~~~~~
 

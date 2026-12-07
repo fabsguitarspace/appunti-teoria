@@ -49,6 +49,10 @@ html_theme_options = {
             "url": "https://appunti-di-repertorio-per-chitarra-jazz.readthedocs.io"
         },
         {
+            "title": "Appunti di Storia",
+            "url": "https://appunti-di-storia-della-chitarra-jazz.readthedocs.io"
+        },
+        {
             "title": "Fabrizio's Guitar Space",
             "url": "https://youtube.com/@fabsguitarspace",
             "external": True,
@@ -67,7 +71,7 @@ html_permalinks_icon = "<span>¶</span>"
 
 html_css_files = ["custom.css"]
 # Menu laterale richiudibile: senza defer, per applicare la scelta prima che la pagina compaia.
-# Link a YouTube in una nuova scheda (link-youtube.js, identico nei tre volumi).
+# Link a YouTube in una nuova scheda (link-youtube.js, identico nei quattro volumi).
 html_js_files = [
     "menu-laterale.js",
     ("link-youtube.js", {"defer": "defer"}),
