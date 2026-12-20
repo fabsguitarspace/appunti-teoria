@@ -1,6 +1,6 @@
 # ADR 0007 — Apparati del volume
 
-- Stato: Accettato il 2026-12-20
+- Stato: Accettato il 2026-12-20; attuato per intero il 2026-12-20
 - Data: 2026-12-20
 - Decisore: utente responsabile dei progetti, nella conversazione di lavoro
 - Ambito: questo progetto; i collegamenti puntano al volume di Storia (`appunti-storia`), che non cambia
@@ -38,7 +38,7 @@ Le nuove voci hanno la stessa forma delle esistenti: definizione breve, esempio 
 
 Prima dei marcatori si approva la lista dei concetti, con il punto del capitolo per ciascuno. Il testo dei capitoli non cambia: l'output del builder `text` deve risultare identico prima e dopo. *Attuato il 2026-12-20:* 116 direttive con 147 voci (133 concetti in 13 capitoli e 14 rinvii), `genindex` fra `glossario` e `note-di-rilascio`. Regole: dopo un titolo il marcatore va a margine prima del primo paragrafo, e dopo un eventuale blocco rientrato (che la direttiva assorbirebbe); per una frase, prima del suo paragrafo o dell'intero elenco; sottovoci con `voce; sottovoce`; i rinvii verso una sottovoce usano la forma con la virgola mostrata dall'indice. Le voci del glossario che i capitoli non spiegano (Drop 2, Enclosure, Scala bebop e altre) restano con il solo rimando al glossario. Segnalato e non corretto: la voce «Emiolia» rimanda al capitolo 12, che non usa la parola.
 
-**C2 — Per approfondire.** Una pagina breve, `per-approfondire.rst`, che elenca soltanto le opere e le risorse già citate nei capitoli, ciascuna con il capitolo che la usa. Nessuna opera nuova. Nel toctree sta dopo `glossario`.
+**C2 — Per approfondire.** Una pagina breve, `per-approfondire.rst`, che elenca soltanto le opere e le risorse già citate nei capitoli, ciascuna con il capitolo che la usa. Nessuna opera nuova. Nel toctree sta dopo `glossario`. *Attuato il 2026-12-20:* tre libri (Bergonzi voll. 1 e 2, Werner) e cinque risorse in rete, autore, titolo e volume senza editore né anno, perché i capitoli non li danno; le sezioni «Riferimenti per approfondire» dei capitoli 10 e 11 restano.
 
 **D1 — Ascolti.** Nessuna pagina: gli ascolti restano nei riquadri e nel capitolo 13.
 

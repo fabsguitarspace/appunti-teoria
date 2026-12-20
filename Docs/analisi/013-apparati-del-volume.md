@@ -1,7 +1,7 @@
 # Analisi — Apparati del volume
 
 - Data: 2026-12-20
-- Stato: decisione accettata ([ADR 0007](../adr/0007-apparati-del-volume.md)) il 2026-12-20, con tutte le raccomandazioni; attuazione non avviata
+- Stato: decisione accettata ([ADR 0007](../adr/0007-apparati-del-volume.md)) il 2026-12-20, con tutte le raccomandazioni; attuata per intero il 2026-12-20 (rimandi a Storia, glossario, indice analitico, Per approfondire)
 - Ambito e richiesta: valutare se e quali apparati di consultazione aggiungere a Teoria. Lo spunto è la chiusura del volume di Storia (ADR 0002 di `appunti-storia`), completata il 20 dicembre 2026. Sono compresi i collegamenti fra Teoria e Storia. Pratica avrà un'analisi propria; Repertorio è fuori ambito.
 
 ## Problema e risultato atteso
