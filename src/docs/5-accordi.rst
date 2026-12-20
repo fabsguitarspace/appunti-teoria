@@ -13,6 +13,9 @@ Triadi
 Definizione e tipologie
 ~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Triade
+
 Una **triade** è un accordo formato da **tre suoni distinti**, costruiti sovrapponendo **due intervalli di terza** a partire da una nota di riferimento, detta fondamentale.
 
 In termini strutturali, una triade contiene:
@@ -106,6 +109,9 @@ Tutte decisioni musicali, non teoriche.
 Rivolti
 ~~~~~~~
 
+.. index::
+   single: Rivolto; di un accordo
+
 Il **rivolto** di una triade è semplicemente un modo diverso di **disporre le stesse tre note**, cambiando quale sta al basso.
 
 La triade non cambia identità… cambia solo “come si presenta”.
@@ -178,6 +184,9 @@ La triade non cambia identità… cambia solo “come si presenta”.
 Triadi late
 ~~~~~~~~~~~
 
+.. index::
+   single: Triadi strette e late
+
 Nelle **triadi late** (dette anche a parti late; in inglese *open position triad* o *spread triad*) le tre note non sono tutte “attaccate”, come nelle triadi strette, ma vengono spaziate, aprendo il suono.
 
 Si ottiene prendendo una delle voci della triade e alzandola o abbassandola di un'ottava:
@@ -205,6 +214,10 @@ Perché:
 
 Le triadi sus
 ~~~~~~~~~~~~~
+
+.. index::
+   single: Sus
+   see: Accordo sospeso; Sus
 
 Le triadi sus (*suspended*) sono un piccolo cambio che fa un'enorme differenza: togli la terza… e al suo posto metti una **seconda** o una **quarta**.
 
@@ -306,6 +319,11 @@ In linea di massima, *gli accordi di sesta sono meno dissonanti di quelli di set
 Struttura degli accordi a quattro voci
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Accordo di settima
+   single: Accordo semidiminuito
+   see: Semidiminuito; Accordo semidiminuito
+
 Se consideriamo solo i più *comuni*, ci sono due accordi di sesta e cinque di settima. Osservane
 la struttura, indicata dai numeri: questi possono essere usati per cantarla e per denominare l'accordo.
 
@@ -405,6 +423,9 @@ Nel rivoltare un accordo si crea un intervallo che **non è una terza** (può es
 
 Sesta o settima?
 ~~~~~~~~~~~~~~~~
+.. index::
+   single: Accordo di sesta
+
 Possiamo notare che alcuni rivolti possono avere due nomi: uno nel caso in cui lo consideriamo accordo di *sesta* e uno nel caso in cui lo consideriamo accordo di *settima*.
 
 Questo accade per gli accordi *Maggiore sesta* e *Minore sesta*. Questo accade perché gli accordi di sesta hanno come tonica la terza minore dell'accordo avente la sesta come tonica. Sembra un giro di parole ma in termini concreti abbiamo:
@@ -436,6 +457,10 @@ Che sia maggiore, minore o dominante, la settima racconta sempre una storia di i
 
 Le estensioni
 ~~~~~~~~~~~~~
+
+.. index::
+   single: Estensioni
+   single: Tensione
 
 Le estensioni non nascono per complicare le cose. Nascono perché le voci **continuano a muoversi**.
 

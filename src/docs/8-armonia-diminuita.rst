@@ -12,12 +12,18 @@ Il diminuito è l'accordo più mobile della tonalità. Nella maggior parte dei c
 Accordi e scale diminuite
 -------------------------
 
+.. index::
+   single: Accordo diminuito
+
 Un accordo di settima diminuita contiene **due tritoni** (in C°7: Do–Sol♭ e Mi♭–La); la triade diminuita ne ha uno solo. Nei collegamenti che studiamo qui, il diminuito prepara l'accordo vicino: segui dove vanno le singole voci per sentire la risoluzione.
 
 Ogni diminuito di passaggio si può completare con le note della tonalità che lo circonda, ottenendo una scala di otto suoni. Le note del diminuito cambiano a seconda della posizione nella tonalità, come succede per le dominanti secondarie; per comodità di lettura molti musicisti le scrivono con l'enarmonico più semplice.
 
 Funzione di accordi diminuiti di passaggio
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Diminuito di passaggio
 
 In passato il diminuito è servito ad armonizzare quasi ogni collegamento possibile. Con il tempo però alcuni movimenti si sono imposti, e oggi li riconosci all'ascolto come **funzioni di passaggio**:
 
@@ -43,6 +49,9 @@ Quando ne incontri uno in un brano, prova tutte e quattro le possibili fondament
 La funzione diminuita di colore
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Diminuito di colore
+
 Non tutti i diminuiti sono di passaggio. Alcuni sono la parte alta di una dominante con nona minore (ci torniamo fra poco); altri servono soltanto a dare colore.
 
 Il **diminuito di colore** si trova di solito sul I o sul V e ha la stessa fondamentale dell'accordo che lo circonda: non si sposta di semitono, si appoggia sopra. Quando un I o un V durano a lungo, il diminuito altera per un momento la loro struttura e poi ritorna all'accordo di partenza, mettendo in movimento una zona che altrimenti resterebbe ferma.
@@ -55,6 +64,9 @@ Qui la scala diminuita simmetrica funziona bene, perché contiene le quattro not
 
 Ritardo di risoluzione
 ~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Ritardo di risoluzione
 
 Un modo classico di colorare un II–V–I è far aspettare la tonica: dopo il V7 arriva prima il I°7, poi il I. Ascolta nell'esempio come le voci del C°7 scivolano su quelle di CΔ7:
 
@@ -102,6 +114,9 @@ Le prime due battute di «Stella by Starlight», nella tonalità di Si♭, sono 
 
 Il metodo di Barry Harris
 -------------------------
+
+.. index::
+   single: Harris, Barry; metodo
 
 **Barry Harris** non ha lasciato “un sistema” nel senso accademico del termine. Ha lasciato un modo di pensare il jazz che è più vicino a una lingua che a una teoria: pochi principi forti, ripetuti fino a diventare automatici, con un obiettivo chiaro... far suonare il bebop come se fosse la cosa più naturale del mondo.
 
@@ -159,6 +174,9 @@ Il punto teorico non è la formula... è la funzione: il diminuito ti permette d
 
 La scala come “scala di accordi”
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Scala di sesta diminuita
 
 Un altro aspetto fondamentale del metodo di Barry Harris è che la scala non è un'entità astratta, ma è sempre legata a un accordo. La scala è una “scala di accordi”, cioè una collezione di note che si ottiene combinando le note di un accordo stabile (come C6) con le note di un accordo diminuito che funge da passaggio (come D°7).
 

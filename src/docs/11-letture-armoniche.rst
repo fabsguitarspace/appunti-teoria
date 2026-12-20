@@ -70,6 +70,10 @@ Un blues con le sostituzioni jazz
     | B♭7 | B°7 | F7 | D7 |
     | Gm7 | C7 | F7 D7 | Gm7 C7 |
 
+.. index::
+   single: Blues; lettura armonica
+   single: Turnaround
+
 La forma di dodici battute resta quella del blues: I7 per quattro battute, IV7 nella quinta, ritorno al I nella settima, V nella nona. Le sostituzioni aggiungono direzione senza cambiare la forma: Cm7–F7 prepara il B♭7 come un II–V verso il IV; B°7 è un diminuito di passaggio fra B♭7 e il ritorno a F7 con il Do al basso; D7 è V7/II e apre il II–V finale. L'ultimo giro F7–D7–Gm7–C7 è un turnaround I–VI–II–V con il VI reso dominante.
 
 Qui F7 non è la dominante di Si♭ ogni volta che compare: nelle prime battute è il centro. È il contesto, cioè il ritorno del basso e della melodia, a dire quale lettura vale in quel punto.

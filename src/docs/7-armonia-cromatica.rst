@@ -10,6 +10,9 @@ Armonia cromatica
 Armonia diatonica vs cromatica
 ------------------------------
 
+.. index::
+   single: Armonia cromatica
+
 Finora gli accordi sono nati dentro una scala: maggiore, minore naturale, armonica, melodica, dorica. Ogni accordo aveva un posto nella tonalità e una funzione: riposare, preparare, spingere. Anche qui, quando un accordo viene associato a una scala, vale la :ref:`lettura a posteriori <lettura-a-posteriori>`: prima il suono, poi il nome.
 
 In questo capitolo entrano le note che la scala non contiene. Non servono a uscire dalla tonalità ma a muoversi dentro di essa con più direzione: una nota estranea crea un attrito, e l'attrito chiede una risoluzione precisa. Le forme più comuni sono cinque:
@@ -49,6 +52,10 @@ Ciò che rende dominante un accordo è il **tritono** fra terza e settima minore
 
 Dominanti estese e secondarie
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Dominante secondaria
+   single: Dominante estesa
 
 Escluso il V7 della tonalità, una dominante può portare in due direzioni diverse.
 
@@ -109,6 +116,9 @@ Se invece la dominante risolve su un **altro accordo cromatico**, di solito un'a
 
 Dominanti in caduta
 ~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Dominanti in caduta
 
 Collega più dominanti, ognuna sulla fondamentale della successiva, e il basso scende per quinte attraverso il circolo: in teoria fino a toccare tutte e dodici le tonalità. In pratica i brani ne usano un tratto, tre o quattro anelli, e questo procedimento si chiama **dominanti in caduta**.
 
@@ -182,6 +192,10 @@ Quando invece il nuovo centro si conferma e dura, l'analisi cambia riferimento: 
 IIm7 introduttivi
 ~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: IIm7 introduttivo
+   single: Ritmo armonico
+
 Davanti a qualsiasi dominante puoi mettere il suo IIm7, una quinta sopra, e ottenere un II–V verso lo stesso bersaglio. In genere il IIm7 prende il tempo forte e la dominante quello debole, e il ritmo armonico raddoppia.
 
 Nell'analisi però il protagonista resta il V7: è la sua risoluzione a dire dove sta andando la frase. Il IIm7 è un ospite, che rende il movimento più ricco senza cambiarne la direzione.
@@ -201,6 +215,9 @@ Una catena di II–V può anche risolvere ogni dominante direttamente sul II suc
 II-V secondari
 ~~~~~~~~~~~~~~
 
+.. index::
+   single: II–V; secondario
+
 Quando il IIm7 che introduce la dominante secondaria è già un accordo della tonalità (IIIm7 o VIm7), quell'accordo fa due lavori insieme: è un grado diatonico e il II di un II–V locale. Si indica con **II–V/x**.
 
 Se il bersaglio è un accordo minore (IIm7, IIIm7, VIm7) il II–V che lo prepara prende spesso la forma minore, IIø – V7, mentre IIm7 – V7 si usa soprattutto verso accordi maggiori. Nell'esempio F♯ø – B7 → Em7 e Bø – E7 → Am7.
@@ -218,8 +235,15 @@ Se il bersaglio è un accordo minore (IIm7, IIIm7, VIm7) il II–V che lo prepar
 Sostituzione di tritono
 -----------------------
 
+.. index::
+   single: Sostituzione di tritono
+   see: Tritone substitution; Sostituzione di tritono
+
 Il tritono
 ~~~~~~~~~~
+
+.. index::
+   single: Tritono
 
 Il **tritono** è uno degli intervalli più strani e più utili di tutta la musica occidentale. Non perché sia “diabolico” (quella è folklore), ma perché è instabile e simmetrico allo stesso tempo.
 
@@ -294,6 +318,9 @@ E quella ♯11 non è una nota qualsiasi: in D♭7♯11 è Sol, la fondamentale 
 Dominante funzionale e non funzionale
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Dominante funzionale e non funzionale
+
 Una **dominante funzionale** è un accordo di dominante che:
 
 - contiene una tensione interna chiara (tipicamente il tritono 3ª–7ª)
@@ -335,6 +362,10 @@ La sigla è identica. La sensazione è diversa.
 Interscambio modale
 -------------------
 
+.. index::
+   single: Interscambio modale
+   see: Modal interchange; Interscambio modale
+
 L'**interscambio modale** prende in prestito accordi da un modo **parallelo**, cioè con la stessa tonica. In teoria qualunque modo può prestare accordi a qualunque altro; nella pratica il prestito più comune va dal minore al maggiore: in una canzone in Do maggiore compaiono accordi di Do minore.
 
 .. important::
@@ -356,6 +387,9 @@ Il risultato è un centro tonale a colori misti: Do resta casa, ma alcune stanze
 
 Funzione di sottodominante minore
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Sottodominante minore
 
 Fra gli accordi presi dal minore, alcuni hanno una funzione precisa: la **sottodominante minore**. Al normale movimento di sottodominante, il Fa che scende al Mi (4 → 3), aggiungono un secondo movimento, il La♭ che scende al Sol (♭6 → 5).
 
@@ -385,6 +419,9 @@ E infatti:
 
 Dominante minore 
 ^^^^^^^^^^^^^^^^
+
+.. index::
+   single: Dominante minore
 
 Anche una dominante può fare questo lavoro. G7♭9 porta in sé il La♭ (la nona minore) che scende al Sol della tonica: è una **dominante minore** in un contesto maggiore, e il suo ritorno ha il colore della sottodominante minore.
 
@@ -424,6 +461,9 @@ Qui c'è una cosa molto sottile ma fondamentale:
    <audio controls class="audio-controls">
       <source src="_static/music/backdoor.mp3" type="audio/mp3">
    </audio>
+
+.. index::
+   single: Backdoor
 
 Si potrebbe considerarla una risoluzione d'inganno di un II–V verso Mi♭, ma nei brani è così frequente da avere un nome suo: **cadenza backdoor**, la «porta sul retro», perché la tonica arriva dal basso, da B♭7 un tono sotto, invece che dalla dominante.
 

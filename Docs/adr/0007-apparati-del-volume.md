@@ -36,7 +36,7 @@ Le nuove voci hanno la stessa forma delle esistenti: definizione breve, esempio 
 
 **B3 — Indice analitico.** Si aggiungono marcatori `.. index::` nel punto in cui ciascun concetto è definito o trattato per esteso. Sono da 100 a 150 concetti, con rinvii `see:` per sinonimi e termini inglesi. Il `genindex` entra nel toctree subito prima di `note-di-rilascio`.
 
-Prima dei marcatori si approva la lista dei concetti, con il punto del capitolo per ciascuno. Il testo dei capitoli non cambia: l'output del builder `text` deve risultare identico prima e dopo.
+Prima dei marcatori si approva la lista dei concetti, con il punto del capitolo per ciascuno. Il testo dei capitoli non cambia: l'output del builder `text` deve risultare identico prima e dopo. *Attuato il 2026-12-20:* 116 direttive con 147 voci (133 concetti in 13 capitoli e 14 rinvii), `genindex` fra `glossario` e `note-di-rilascio`. Regole: dopo un titolo il marcatore va a margine prima del primo paragrafo, e dopo un eventuale blocco rientrato (che la direttiva assorbirebbe); per una frase, prima del suo paragrafo o dell'intero elenco; sottovoci con `voce; sottovoce`; i rinvii verso una sottovoce usano la forma con la virgola mostrata dall'indice. Le voci del glossario che i capitoli non spiegano (Drop 2, Enclosure, Scala bebop e altre) restano con il solo rimando al glossario. Segnalato e non corretto: la voce «Emiolia» rimanda al capitolo 12, che non usa la parola.
 
 **C2 — Per approfondire.** Una pagina breve, `per-approfondire.rst`, che elenca soltanto le opere e le risorse già citate nei capitoli, ciascuna con il capitolo che la usa. Nessuna opera nuova. Nel toctree sta dopo `glossario`.
 

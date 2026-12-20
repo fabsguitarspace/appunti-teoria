@@ -85,6 +85,9 @@ Perché la musica, alla fine, non è altro che questo: un continuo gioco di dist
 Intervalli essenziali
 ---------------------
 
+.. index::
+   single: Intervallo
+
 Questa non è una lista da memorizzare. È un promemoria.
 
 Gli intervalli che seguono non sono “importanti” perché lo dice la teoria, ma perché ricorrono continuamente nella musica che ascolti e suoni, anche quando non te ne accorgi.
@@ -209,6 +212,9 @@ Se ne riconosci il suono, hai già fatto metà del lavoro.
    <audio controls class="audio-controls">
       <source src="_static/music/intervallo-p4.mp3" type="audio/mp3">
    </audio>
+
+.. index::
+   single: Tritono
 
 **Tritono**
 
@@ -349,6 +355,9 @@ Ora tieni il Si dentro Cmaj7, senza farlo salire. L'accordo può sostenere una c
 Qualità degli intervalli
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Intervallo; qualità
+
 Ad ogni intervallo viene assegnato un numero (seconda, terza, quinta, ecc.) ma anche un nome che determina la *qualità* (giusto o perfetto, maggiore, minore, aumentato e diminuito). Le qualità sono espresse con dei simboli:
 
 - **Perfetto (o Giusto)** = **P**
@@ -383,6 +392,9 @@ Se alziamo di un semitono gli intervalli maggiori e perfetti, essi prendono il n
 
 Se invece abbassiamo di un semitono gli intervalli minori o perfetti, essi prendono il nome di **diminuiti**.
 
+.. index::
+   single: Intervallo; composto
+
 Gli intervalli più piccoli di un'ottava sono detti **semplici**, altrimenti sono detti **composti**.
 
 Gli intervalli composti hanno la stessa qualità della loro controparte all'interno dell'ottava, ma il numero che li identifica è alzato di sette unità:
@@ -395,6 +407,9 @@ Quarta aumentata → Undicesima aumentata
 
 Rivolti degli intervalli
 ~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Rivolto; di un intervallo
 
 Il rivolto di un intervallo semplice (più piccolo di un'ottava) si realizza
 portando su di un'ottava la sua nota più bassa e misurando la nuova distanza

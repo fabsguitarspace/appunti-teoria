@@ -20,6 +20,9 @@ Molti standard jazz, così come gran parte della musica tonale del Novecento, co
 La modulazione non è cromatismo
 ---------------------------------
 
+.. index::
+   single: Modulazione
+
 Un accordo estraneo alla tonalità non implica automaticamente una modulazione.
 
 Le dominanti secondarie, i sostituti di tritono, gli accordi presi in prestito dall'interscambio modale o altri movimenti cromatici possono arricchire il discorso armonico senza farci realmente percepire un nuovo centro tonale.
@@ -101,6 +104,9 @@ Per questo motivo, nell'analisi jazzistica, riconoscere i centri tonali è molto
 Modulazione diretta
 ~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Modulazione diretta
+
 Al cadenzare di una progressione sul centro tonale (risoluzione sul primo grado), si può modulare *direttamente* verso una nuova tonalità. La chiusura di una frase può rendere più netto il confine con la tonalità successiva. Il nuovo centro va comunque reso riconoscibile attraverso ciò che segue: la cadenza precedente, da sola, non garantisce la chiarezza del passaggio. Questa forma di modulazione è detta semplicemente **modulazione diretta**. Spesso la scelta della nuova tonalità segue modelli precisi, come le terze maggiori ascendenti:
 
 
@@ -132,6 +138,9 @@ la percezione del nuovo centro dipende anche da melodia, basso, ritmo e forma.
 Tonicizzazione o nuovo centro?
 --------------------------------
 
+.. index::
+   single: Tonicizzazione
+
 Confrontiamo due percorsi costruiti per questo confronto:
 
 - CΔ → A7 → Dm7 → G7 → CΔ
@@ -150,6 +159,9 @@ brevi o ambigui è utile dichiarare entrambe le letture possibili.
 Modulazione attraverso un accordo comune
 ------------------------------------------
 
+.. index::
+   single: Modulazione per accordo comune
+
 Un **accordo pivot** appartiene a entrambe le tonalità e cambia funzione
 nel corso del passaggio. Nel secondo percorso Am7 è VI in Do e II in Sol.
 Non è la sola presenza dell'accordo comune a produrre la modulazione:
@@ -161,6 +173,9 @@ non significa automaticamente che esista un accordo pivot diatonico.
 
 Reinterpretazione enarmonica
 ------------------------------
+
+.. index::
+   single: Reinterpretazione enarmonica
 
 Anche la simmetria del diminuito, incontrata in :doc:`8-armonia-diminuita`,
 può collegare centri differenti. B°7 contiene Si–Re–Fa–La♭ e può risolvere
@@ -185,6 +200,9 @@ Non tutte le modulazioni sono ugualmente probabili. Negli standard alcune direzi
 
 Catene di II–V
 --------------
+
+.. index::
+   single: II–V; catene
 
 Quando i II–V si susseguono, ognuno indica per un momento un centro diverso. Davanti a una catena chiediti per ogni coppia: arriva sul suo I? Quanto ci resta?
 

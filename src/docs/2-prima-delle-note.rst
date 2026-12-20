@@ -106,6 +106,9 @@ Il ritmo non si studia, si abita
 Pulsazione come camminata
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Pulsazione
+
 Il ritmo non è una divisione matematica del tempo.
 
 È una pulsazione.
@@ -126,6 +129,9 @@ Il piede che batte, il respiro, il micro-movimento della mano destra... tutto qu
 
 Accento e gravità
 ~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Accento
 
 Il ritmo non è piatto. Ha peso.
 
@@ -194,6 +200,9 @@ La teoria serve, eccome… ma serve a preparare un gesto che poi deve accadere s
 A un certo punto devi fidarti dell'orecchio, del corpo, del tempo. Non è ignoranza: è intelligenza incarnata.
 
 È la differenza tra sapere cos'è una cadenza e sentire che “siamo arrivati”. E quando la senti, la teoria smette di comandare… e inizia finalmente a spiegare.
+
+.. index::
+   single: Pentagramma
 
 La notazione musicale sul pentagramma ... una mappa, non il territorio
 ----------------------------------------------------------------------
@@ -278,6 +287,9 @@ La chiave dice:
 
  👉 questa linea rappresenta questa nota (ad esempio Sol, Fa, Do, ecc.)
 
+.. index::
+   single: Chiave musicale
+
 Sulla chitarra userai quasi sempre la **chiave di violino**. Attenzione: la chitarra è uno strumento traspositore all'ottava. Le note scritte suonano un'ottava più in basso, e per questo negli spartiti per chitarra trovi spesso un piccolo «8» sotto la chiave.
 
 La chiave di violino fissa il **Sol** su una linea precisa e, da lì, tutte le altre note si organizzano per gradi congiunti:
@@ -352,6 +364,9 @@ come va accentato davvero
 
 Quello lo impari solo ascoltando.
 
+.. index::
+   single: Alterazione
+
 Diesis, bemolle e bequadro servono a modificare l'altezza delle note.
 
 Indicano:
@@ -397,6 +412,9 @@ A cosa serve davvero:
 - tornare alla nota “naturale”
 - evitare ambiguità di lettura
 - ripristinare l'intonazione corretta all'interno della battuta
+
+.. index::
+   single: Enarmonia
 
 L'enarmonia è il fatto che due (o più) note si scrivono in modo diverso ma suonano uguali:
 
@@ -520,6 +538,9 @@ Se lo usi come mappa di riferimento, chiarisce moltissimo.
 
 Il sistema di nomenclatura delle note anglosassoni
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Nomenclatura anglosassone
 
 Nel sistema anglosassone le note musicali sono indicate con lettere dell'alfabeto, invece dei nomi latini tradizionali.
 

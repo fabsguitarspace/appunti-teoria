@@ -26,6 +26,7 @@ Realizzati con l'assistenza dell'intelligenza artificiale.
 
   11-letture-armoniche
   glossario
+  genindex
   note-di-rilascio
 
 .. rst-class:: ultimo-aggiornamento

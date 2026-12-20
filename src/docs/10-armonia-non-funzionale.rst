@@ -20,10 +20,16 @@ tonali. Un brano può alternare passaggi funzionali e non funzionali.
 Centro e funzione sono due domande diverse
 --------------------------------------------
 
+.. index::
+   single: Armonia non funzionale
+
 Possiamo sentire una nota come centro senza aspettare una cadenza V-I.
 La ripetizione, il basso, la durata e la conclusione della melodia possono
 renderla stabile. Viceversa una sigla, da sola, non determina la funzione:
 G7 può condurre a C oppure essere la sonorità stabile di un vamp.
+
+.. index::
+   single: Vamp
 
 Un **vamp** è una breve figura ripetuta, ritmica e spesso armonica.
 La ripetizione può farci ascoltare il ritorno come parte di un ciclo,
@@ -31,6 +37,9 @@ anziché come conclusione di una cadenza.
 
 Armonia modale
 ----------------
+
+.. index::
+   single: Armonia modale
 
 In :doc:`4-scale` abbiamo distinto i modi per struttura e colore.
 Qui la domanda diventa: che cosa rende quel modo riconoscibile nel tempo?
@@ -53,6 +62,10 @@ della musica, non dal conteggio delle note.
 Pedale e ostinato
 -------------------
 
+.. index::
+   single: Pedale
+   single: Ostinato
+
 Un **pedale** mantiene o ripete una nota mentre le armonie cambiano.
 Un **ostinato** ripete una figura, che può comprendere più note e un ritmo.
 Il pedale di Re del vamp aiuta a conservare il centro, ma il pedale può
@@ -64,6 +77,9 @@ un arrivo. La stessa tecnica può svolgere ruoli differenti.
 
 Note comuni e movimento per colore
 ------------------------------------
+
+.. index::
+   single: Movimento per colore
 
 Un altro esempio originale:
 
@@ -83,6 +99,9 @@ descrivere il collegamento senza imporre una tonalità.
 Accordi paralleli e strutture per quarte
 ------------------------------------------
 
+.. index::
+   single: Parallelismo
+
 Nel **parallelismo** una struttura si sposta mantenendo il proprio disegno.
 Per esempio Re–Sol–Do → Mi–La–Re sposta ogni voce di un tono.
 Sono due strutture costruite per quarte: non occorre completarle
@@ -95,6 +114,9 @@ né una modulazione né l'assenza di un centro.
 
 Il blues richiede una lettura propria
 ---------------------------------------
+
+.. index::
+   single: Blues; lettura armonica
 
 La struttura di settima di dominante non coincide sempre con la funzione
 di dominante. In un blues in Do, C7 può rappresentare il centro e F7 il
@@ -128,6 +150,10 @@ l'accordo sopra di esso svolga una funzione di dominante.
 Strutture per quarte e ambiguità
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Voicing per quarte
+   see: Quartale; Voicing per quarte
+
 Su Re al basso confronta **Re–Sol–Do–Fa** e **Re–La–Re–Sol**.
 Il primo gruppo comprende 1–11–♭7–♭3 rispetto a Re; il secondo
 1–5–1–11. Il primo contiene il Fa che caratterizza il minore, il secondo
@@ -144,6 +170,10 @@ tre voci descritti nel volume di Pratica.
 
 Triadi come strutture superiori
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Struttura superiore
+   see: Upper structure; Struttura superiore
 
 Sopra **Do–Mi–Si** aggiungiamo la triade maggiore **Re–Fa♯–La**.
 Rispetto a Do, le tre note della triade sono **9–♯11–13**.
@@ -166,6 +196,9 @@ in :doc:`9-modulazione`.
 
 Pentatoniche sovrapposte
 ~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Pentatoniche sovrapposte
 
 La pentatonica di Mi minore contiene **Mi–Sol–La–Si–Re**. Su Dm7
 queste note diventano **9–11–5–13–1**. È una selezione del materiale
@@ -205,6 +238,9 @@ Meno note comuni ci sono, più l'uscita è evidente. Il side-slip della sezione 
 
 Side-slip: tensione riconoscibile e rientro
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Side-slip
 
 Un **side-slip** sposta temporaneamente un materiale riconoscibile,
 spesso di un semitono, e lo riconduce al contesto iniziale. Dal frammento

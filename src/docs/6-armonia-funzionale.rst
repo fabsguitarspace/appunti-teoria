@@ -20,6 +20,10 @@ Armonizzare la scala maggiore
 Accordi diatonici
 ~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Accordi diatonici
+   single: Numeri romani
+
 Capiamo bene cosa intendiamo per *diatonico*. Una musica, una nota, un accordo o un intervallo è **diatonico** quando:
 
 - usa **solo le note di una determinata scala**
@@ -168,6 +172,9 @@ Aree tonali
 Cos'è un area tonale
 ~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Area tonale
+
 Un'**area tonale** (o “regione tonale”) è l'insieme di note e accordi che, in un certo tratto di musica, vengono organizzati attorno a un **centro** (la tonica) tramite una gerarchia di stabilità e di funzioni (tonica, dominante, sottodominante).
 
 Non basta “usare le note di Do maggiore” per essere in Do maggiore. Serve che Do venga percepito come centro, cioè che la musica lo confermi con cadenze, risoluzioni, accenti strutturali, durata, posizione metrica, registri, ecc.
@@ -183,6 +190,9 @@ La presenza di Si o Fa è un indizio, ma non basta da sola ad assegnare una funz
 Area di tonica
 ^^^^^^^^^^^^^^
 
+.. index::
+   single: Area tonale; di tonica
+
 Il I è il riferimento principale. IIIm e VIm possono prolungarne il campo grazie alle note condivise, quando il contesto conferma quella lettura.
 
 In Do maggiore Em condivide Mi e Sol con C; Am condivide Do e Mi con C. Questo permette di variare il basso e il colore senza allontanarsi necessariamente dal centro. Non significa che ogni Em o Am abbia sempre la stessa funzione.
@@ -190,12 +200,18 @@ In Do maggiore Em condivide Mi e Sol con C; Am condivide Do e Mi con C. Questo p
 Area di sottodominante
 ^^^^^^^^^^^^^^^^^^^^^^
 
+.. index::
+   single: Area tonale; di sottodominante
+
 IIm e IV preparano spesso la dominante. Nel II–V–I in Do, Dm7 porta verso G7: Fa resta comune e Do può scendere a Si. Il movimento comincia prima dell'arrivo sul V.
 
 Nelle triadi Dm e F compare Fa, il IV grado della tonalità. Passando alle settime trovi Dm7 e Fmaj7: il colore si amplia, ma in una cadenza possono continuare a preparare il V. Osserva il movimento delle voci, non soltanto la presenza di Fa.
 
 Area di dominante
 ^^^^^^^^^^^^^^^^^
+
+.. index::
+   single: Area tonale; di dominante
 
 V e VII° preparano tipicamente il I; con le settime diventano V7 e VII∅7. In Do maggiore, G7 contiene Si e Fa: nel passaggio a C, Si può salire a Do e Fa scendere a Mi. B∅7 contiene lo stesso tritono e può partecipare alla stessa preparazione.
 
@@ -207,6 +223,9 @@ La triade G contiene già Si, pur senza Fa. Aggiungere la settima rende esplicit
 
 Sostituzione funzionale
 ^^^^^^^^^^^^^^^^^^^^^^^
+
+.. index::
+   single: Sostituzione funzionale
 
 .. important::
 
@@ -221,6 +240,9 @@ Tonicizzazione
 
 Dalla funzione dominante alla “tonicizzazione”
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Tonicizzazione
 
 Per far nascere un'altra area tonale, la musica può comportarsi come se un'altra nota X fosse una tonica, anche solo per pochi istanti. 
 
@@ -245,6 +267,11 @@ Rigorosamente: due aree sono vicine se la loro collezione diatonica differisce p
 
 Il ruolo dei pivot chord e delle note comuni
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.. index::
+   single: Accordo pivot
+   see: Pivot chord; Accordo pivot
+   single: Note comuni
+
 Un modo “pulito” per generare una nuova area è usare un **accordo pivot**: un accordo che appartiene sia alla vecchia area sia alla nuova, e poi reinterpretarlo funzionalmente.
 
 Esempio tipico: un accordo che era “IIm” in una tonalità diventa “IVm” in un'altra, ecc. L'accordo è lo stesso, cambia il suo “significato” perché cambia la gravità attorno.
@@ -264,10 +291,16 @@ In altre parole: l'area tonale nasce quando cambia la gerarchia, non quando camb
 Cadenze
 -------
 
+.. index::
+   single: Cadenza
+
 Chiamiamo **cadenza** il movimento che riporta al primo grado. Il modo in cui ci arriva cambia il carattere del ritorno: dalla dominante l'arrivo è deciso, dalla sottodominante è più morbido. Qui restiamo fra gli accordi della tonalità; le cadenze cromatiche arrivano nel capitolo successivo.
 
 Cadenze di dominante
 ~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Cadenza; di dominante
 
 Il V7 che va al I è il ritorno più netto che una tonalità conosca. Lo stesso lavoro può farlo il VIIø, ma accade di rado: in pratica la cadenza di dominante è **V7 – I**. La tradizione classica la chiama **cadenza perfetta**; nel jazz chiude quasi ogni frase.
 
@@ -281,10 +314,18 @@ Il V7 che va al I è il ritorno più netto che una tonalità conosca. Lo stesso 
       <source src="_static/music/cadenza-perfetta.mp3" type="audio/mp3">
    </audio>
 
+.. index::
+   single: Ciclo
+   see: Movimento per ciclo; Ciclo
+
 Ascoltala nelle voci, non solo nelle sigle. In G7 → C il Si sale di un semitono al Do e il Fa scende di un semitono al Mi: i due gradi instabili della tonalità, VII e IV, si appoggiano su tonica e terza. Intanto il basso scende di quinta, da Sol a Do, lo stesso passo del circolo delle quinte. Nel linguaggio jazz questo movimento delle fondamentali si chiama **movimento per ciclo**.
 
 Cadenze di sottodominante
 ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Cadenza; di sottodominante
+   see: Cadenza plagale; Cadenza, di sottodominante
 
 Senza la sensibile il ritorno è più dolce. Nella cadenza di sottodominante arriva al I un accordo che contiene il IV grado ma non il VII: il Fa scende al Mi, e nessuna voce deve salire dal Si al Do.
 
@@ -335,6 +376,9 @@ La tradizione classica chiama questo ritorno **cadenza plagale**. Negli esempi c
 Cadenza d'inganno
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Cadenza; d'inganno
+
 Dopo un V7 l'orecchio si aspetta il I. Se arriva un altro accordo, la sorpresa ha un nome: **cadenza d'inganno**. Quasi sempre l'accordo che prende il posto della tonica appartiene alla stessa famiglia, VIm7 o IIIm7: le voci si muovono come nella cadenza perfetta, almeno in parte, ma il basso va altrove e la frase resta aperta.
 
 
@@ -362,6 +406,10 @@ Dopo un V7 l'orecchio si aspetta il I. Se arriva un altro accordo, la sorpresa h
 
 Cadenza composta
 ~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Cadenza; composta
+   single: II–V–I
 
 La cadenza completa attraversa tutte e tre le funzioni: sottodominante, dominante, tonica. Nel jazz e nella canzone la sua forma tipica è **IIm7 – V7 – I**, chiamata **cadenza composta**; nella musica classica la stessa idea è IV – V – I, la cadenza composta perfetta.
 
@@ -391,6 +439,9 @@ Questo percorso è così radicato nell'ascolto che basta il II–V per far senti
 La progressione I VI II V
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: I–VI–II–V
+
 Metti un VIm7 davanti al II–V e ottieni il giro più usato del repertorio: **I – VIm7 – IIm7 – V7**. Le prime due battute restano nell'area di tonica, le ultime due preparano il ritorno: due battute di riposo, due di tensione.
 
 Improvvisando, prova a sentire questo respiro anche senza guardare le sigle. Le frasi che si distendono sulle prime due battute e si mettono in movimento sulle ultime due suonano naturali proprio perché seguono le funzioni.
@@ -410,8 +461,15 @@ Improvvisando, prova a sentire questo respiro anche senza guardare le sigle. Le 
 Tonalità minore: un centro, più scale
 -------------------------------------
 
+.. index::
+   single: Tonalità minore
+
 Il minore non è una tonalità, è una famiglia
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Relativa
+   single: Parallela
 
 La scala maggiore genera un solo insieme di accordi diatonici. Il minore no: nei brani in minore incontri accordi che vengono da scale diverse, e per leggerli conviene sapere da dove arrivano.
 
@@ -489,6 +547,9 @@ Il modo che parte dal quinto grado della minore armonica, Sol–La♭–Si–Do�
 Armonizzazione della scala minore armonica
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Minore armonica; armonizzazione
+
 Armonizzata per intero, la minore armonica dà accordi poco comuni e molto tesi, come CmΔ7, E♭Δ7♯5 e B°7: nei brani se ne usano pochi.
 
 
@@ -538,6 +599,9 @@ Anche la minore armonica ha sette modi. Nel repertorio quello che conta davvero 
 
 Armonizzazione della scala minore melodica
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Minore melodica; armonizzazione
 
 Facciamo lo stesso esercizio di armonizzazione sulla scala minore melodica:
 
@@ -672,6 +736,9 @@ La dominante minore “diatonica” esiste, ma per una cadenza conclusiva spesso
 Il ciclo minore
 ~~~~~~~~~~~~~~~
 
+.. index::
+   single: Ciclo minore
+
 Il “ciclo minore” è il giro tipico costruito sul movimento per quinte discendenti dentro la tonalità minore, la forma più usata (in chiave jazz) è questa:
 
 IVm7 → ♭VII7 → ♭IIIΔ → ♭VIΔ → IIø → V7 → Im
@@ -693,6 +760,9 @@ Questa sequenza corrisponde alla progressione di accordi del brano "Autumn Leave
 
 L'accordo semidiminuito
 ~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Accordo semidiminuito
 
 Il concetto di “semidiminuito” (indicato sia come m7♭5 sia come ø) come entità autonoma e separata è molto moderno e scolastico.
 

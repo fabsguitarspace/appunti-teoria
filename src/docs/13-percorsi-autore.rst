@@ -18,6 +18,9 @@ uniforma carriere che comprendono contesti e periodi differenti.
 Un metodo di analisi
 --------------------
 
+.. index::
+   single: Analisi; metodo
+
 #. Identifica la registrazione e separa tema, solo e accompagnamento.
 #. Canta una frase breve e descrivine attacchi, pause, registro e conclusione.
 #. Scrivi le note reali e i loro gradi rispetto al basso e all’accordo.

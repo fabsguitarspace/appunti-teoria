@@ -16,6 +16,12 @@ nel jazz modale e nella fusion. Non sono tecniche esclusive di questi generi.
 Pulsazione, suddivisione, metro e accento
 -----------------------------------------
 
+.. index::
+   single: Pulsazione
+   single: Suddivisione
+   single: Metro
+   single: Accento
+
 La **pulsazione** è il riferimento regolare che seguiamo nel tempo.
 La **suddivisione** ne articola le parti: due crome, quattro semicrome
 o tre crome di terzina all'interno di una semiminima, per esempio.
@@ -32,6 +38,9 @@ non è necessariamente forte e una nota lunga può iniziare piano.
 Swing e suddivisione regolare
 -----------------------------
 
+.. index::
+   single: Swing
+
 Nel volume di Pratica i licks bebop usano come riferimento audio uno
 swing 2:1. Gli studi modern/fusion adottano invece crome e semicrome
 regolari. Sono scelte esplicite degli esempi, non regole che separano
@@ -46,6 +55,9 @@ microvariazioni che quel modello non esaurisce.
 
 Groove e relazione fra le parti
 -------------------------------
+
+.. index::
+   single: Groove
 
 Il **groove** riguarda la ricorrenza e l'incastro di basso, batteria,
 accordi e melodia. Non è soltanto una sequenza di colpi della batteria.
@@ -73,6 +85,9 @@ le pause. Confronta il risultato mantenendo lo stesso tempo.
 Spostamento ritmico e gruppi di tre
 -----------------------------------
 
+.. index::
+   single: Spostamento ritmico
+
 Spostare una cellula di una croma conserva il disegno interno, ma cambia
 la sua relazione con il metro. Puoi riconoscerla dalla successione delle
 durate anche se il suo inizio cade in un punto diverso della battuta.
@@ -98,6 +113,9 @@ cinque e sette pulsazioni sulla chitarra.
 
 Metri dispari e raggruppamenti
 ------------------------------
+
+.. index::
+   single: Metri dispari
 
 Il numeratore dice quante unità scritte contiene la battuta; il
 denominatore ne indica il valore. Il raggruppamento precisa come le
@@ -140,6 +158,10 @@ canta gli inizi dei gruppi e lascia scorrere tutte le suddivisioni.
 Poliritmia e polimetria
 -----------------------
 
+.. index::
+   single: Poliritmia
+   single: Polimetria
+
 Una **poliritmia** sovrappone divisioni differenti nello stesso intervallo.
 Nel rapporto 3:2, durante la durata di due semiminime una parte produce
 due attacchi, l'altra tre equidistanti. Misurando il tempo in semiminime,
@@ -155,6 +177,9 @@ richiede, da sola, di scrivere due metri contemporaneamente.
 
 Modulazione metrica: una durata diventa il nuovo riferimento
 ------------------------------------------------------------
+
+.. index::
+   single: Modulazione metrica
 
 Nella **modulazione metrica** una durata del tempo precedente viene
 assunta come unità del nuovo tempo. Bisogna specificare quali due valori
@@ -190,6 +215,9 @@ Successivamente segui il basso: le sue note sui quarti passano da 0,75 a
 
 Sviluppare una cellula
 ----------------------
+
+.. index::
+   single: Cellula; sviluppo
 
 Scegli **Mi–Sol–Si** e un contesto, per esempio Dm7. Conservare un tratto
 riconoscibile permette di cambiare gli altri e costruire una frase più lunga.

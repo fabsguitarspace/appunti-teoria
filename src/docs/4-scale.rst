@@ -10,6 +10,9 @@ Scale
 Scala cromatica
 ---------------
 
+.. index::
+   single: Scala cromatica
+
 La scala cromatica è la cosa più semplice e più fraintesa dell'armonia moderna: **dodici note, tutti i semitoni**. Sulla carta sembra un oggetto “totale”, quasi banale. Nella pratica è uno degli strumenti più raffinati che esistano, perché ti costringe a chiarire una domanda fondamentale:
 
 Se posso suonare tutto... cosa fa sì che qualcosa suoni giusto?
@@ -58,7 +61,15 @@ Il cromatismo non cancella quel centro: lo rende più interessante, come le ombr
 Tre modi teorici di intendere il cromatismo
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Cromatismo
+
 Senza entrare in tecniche “da metodo”, dal punto di vista teorico il cromatismo entra spesso in tre forme principali:
+
+.. index::
+   single: Nota di avvicinamento
+   see: Approach note; Nota di avvicinamento
+   single: Nota di passaggio
 
 1. **Note di avvicinamento (approach notes)**
    
@@ -107,6 +118,9 @@ La cromatica è tutto il vocabolario... ma la musica nasce quando scegli quali p
 La scala maggiore
 -----------------
 
+.. index::
+   single: Scala maggiore
+
 Una scala è una successione ordinata di altezze all'interno di un'ottava, organizzata secondo intervalli precisi, che definisce un campo di possibilità sonore.
 
 Non è un esercizio tecnico, né un elenco di note da memorizzare. **È una mappa di relazioni**.
@@ -152,6 +166,10 @@ Usare una scala come se fosse un contenitore di note “giuste” porta a suonar
 Gradi che vogliono andare da qualche parte
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Grado della scala
+   single: Sensibile
+
 Ogni grado della scala maggiore ha una direzione implicita. Non perché lo dice la teoria, ma perché l'orecchio lo percepisce così.
 
 Alcune note sembrano voler restare dove sono. Altre sembrano chiedere di muoversi.
@@ -182,6 +200,9 @@ Suonarla su e giù non significa usarla. Usarla significa **sentire il peso di o
 
 Perché la tonica non è solo una nota
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Tonica
 
 La tonica non è semplicemente la prima nota della scala. È un centro.
 
@@ -234,6 +255,10 @@ La scala maggiore di Do è il modello base attraverso cui si comprende la strutt
 Altre tonalità
 ~~~~~~~~~~~~~~
 
+.. index::
+   single: Tonalità
+   single: Armatura di chiave
+
 Se una scala maggiore inizia su una tonica diversa da Do, la formula della scala maggiore richiede che vengano apportate modifiche alle note dell'alfabeto musicale.
 
 Per capire perché, proviamo a costruire una scala maggiore partendo dalla tonica Sol (G), seguendo passo dopo passo la formula (T-T-S-T-T-T-S).
@@ -285,6 +310,9 @@ Collocare l'armatura all'inizio indica che i diesis devono essere applicati auto
 
 Il mondo “minore” e le sue ambiguità
 ------------------------------------
+
+.. index::
+   single: Minore; famiglia delle scale
 
 La differenza fondamentale tra una scala maggiore e una scala minore sta nel terzo grado.
 
@@ -387,6 +415,9 @@ Rimangono solo **2 gradi**: il sesto (VI) e il settimo (VII). Abbiamo 4 possibil
 Scala minore naturale
 ^^^^^^^^^^^^^^^^^^^^^
 
+.. index::
+   single: Minore naturale
+
 Se prendiamo sesto e settimo grado entrambi *minori*, cioè abbassati di un semitono, otteniamo la scala **minore naturale**:
 
 .. image:: 
@@ -416,6 +447,9 @@ Non crea una forte attrazione verso la tonica. Descrive un ambiente, più che un
 
 Scala minore armonica
 ^^^^^^^^^^^^^^^^^^^^^
+
+.. index::
+   single: Minore armonica
 
 Se prendiamo solo il sesto grado minore e lasciamo il settimo grado maggiore otteniamo la scala **minore armonica**:
 
@@ -449,6 +483,9 @@ Il sistema diventa teso, verticale, quasi teatrale, drammatica, fortemente direz
 
 Scala minore melodica
 ^^^^^^^^^^^^^^^^^^^^^
+
+.. index::
+   single: Minore melodica
 
 Se prendiamo sesto e settimo grado entrambi *maggiori* otteniamo la scala **minore melodica**:
 
@@ -508,6 +545,9 @@ In tutto il materiale noi ci riferiremo con il nome di la scala minore melodica 
 
 Scala dorica
 ^^^^^^^^^^^^
+
+.. index::
+   single: Scala dorica
 
 Infine abbiamo l'ultima combinazione: il sesto grado resta maggiore e prendiamo il settimo grado minore.
 
@@ -579,6 +619,9 @@ Non è una nota di passaggio. È una relazione strutturale.
 Scala frigia
 ^^^^^^^^^^^^
 
+.. index::
+   single: Scala frigia
+
 Iniziamo sostituendo la seconda minore alla scala minore naturale, la scala che otteniamo prende il nome di **frigia**:
 
 .. image:: 
@@ -597,6 +640,9 @@ Quella ♭2 sopra la tonica crea tensione immediata e senso di gravità molto ma
 
 Scala minore napoletana
 ^^^^^^^^^^^^^^^^^^^^^^^
+
+.. index::
+   single: Scala minore napoletana
 
 Tra le scale “esotiche”, la minore napoletana è una di quelle che hanno un carattere fortissimo ma allo stesso tempo molto “ordinato”.
 
@@ -669,6 +715,9 @@ Se alziamo il sesto grado otteniamo una versione che deriva dalla scala minore m
 Scala dorica ♭2
 ^^^^^^^^^^^^^^^
 
+.. index::
+   single: Scala dorica ♭2
+
 Infine prendiamo la scala dorica e abbassiamo il secondo grado. Questa scala può essere vista sia come una **dorica ♭2** sia come una **frigia ♮6**.
 
 
@@ -696,6 +745,10 @@ Risultato:
 
 Il circolo delle quinte
 -----------------------
+
+.. index::
+   single: Circolo delle quinte
+   see: Circolo delle quarte; Circolo delle quinte
 
 Il **circolo delle quinte** è una rappresentazione ordinata delle tonalità in cui ogni centro tonale è posto a **distanza di una quinta giusta dal precedente**. 
 
@@ -779,6 +832,9 @@ Quando lo capisci così, smette di essere un disegno e diventa un modo di ascolt
 
 Scala pentatonica
 -----------------
+
+.. index::
+   single: Pentatonica
 
 La pentatonica è una di quelle cose che, se la prendi nel modo giusto, ti cambia la vita... se la prendi come “forma da ripetere”, **ti intrappola**.
 
@@ -895,6 +951,9 @@ Questa classificazione segue quella di Jerry Bergonzi, *Inside Improvisation*, v
 Pentatonica minore e blues
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Pentatonica minore
+
 La pentatonica minore è la spina dorsale del blues. E il motivo è proprio quella ♭3 sopra accordi spesso maggiori: crea l'ambiguità espressiva del blues, quel “pianto e sorriso insieme”.
 
 Se aggiungi anche la **quinta diminuita** (♭5) ottieni la famosa "**scala blues**":
@@ -966,6 +1025,9 @@ Anche con note perfettamente temperate puoi far riconoscere una frase blues attr
 
 Cosa rende blues quel materiale è un comportamento melodico e armonico.
 
+.. index::
+   single: Blue note
+
 1. **Ambiguità maggiore/minore**
 
    Il blues fa convivere gradi “minori” nella melodia (♭3, ♭7) con un contesto armonico spesso “maggiore” (il tipico I7). Questa convivenza non è un errore teorico... è identità stilistica.
@@ -989,6 +1051,9 @@ Modi
 
 Modalità
 ~~~~~~~~
+
+.. index::
+   single: Modo
 
 La parola *“modale”* deriva dal latino *modus*. Tradotta in modo libero, significa la “via” o il “modo” in cui qualcosa viene fatto. In musica, riguarda il modo in cui le note vengono organizzate **attorno a un centro tonale**. 
 
@@ -1067,6 +1132,9 @@ Ogni modo è definito dalla sua struttura intervallare interna.
 Ionico
 ~~~~~~
 
+.. index::
+   single: Ionico
+
 Il modo **Ionico** coincide con la scala maggiore tradizionale, contiene una terza maggiore, una settima maggiore e una quinta giusta, creando un forte senso di stabilità tonale. Gli intervalli che le note formano con il centro sono quindi:
 
 .. image:: 
@@ -1082,6 +1150,9 @@ Il modo **Ionico** coincide con la scala maggiore tradizionale, contiene una ter
 
 Dorico
 ~~~~~~
+
+.. index::
+   single: Dorico
 
 Il Dorico conserva la terza minore ma mantiene la sesta maggiore, generando un equilibrio ambiguo tra tensione e apertura. 
 
@@ -1112,6 +1183,9 @@ Modo dorico riportato a Do:
 Frigio
 ~~~~~~
 
+.. index::
+   single: Frigio
+
 Il Frigio è caratterizzato dalla seconda minore, che introduce un attrito immediato rispetto al centro. 
 
 
@@ -1141,6 +1215,9 @@ Modo frigio riportato a Do:
 Lidio
 ~~~~~
 
+
+.. index::
+   single: Lidio
 
 Il Lidio si distingue per la quarta aumentata, che elimina la gravità sottodominante tipica del maggiore. Quando parliamo di gravità sottodominante, non stiamo parlando di un accordo in sé, ma di una forza percettiva.
 
@@ -1188,6 +1265,9 @@ Modo lidio riportato a Do:
 Misolidio
 ~~~~~~~~~
 
+.. index::
+   single: Misolidio
+
 Il Misolidio contiene la settima minore, che indebolisce la spinta risolutiva verso la tonica. 
 
 .. image:: 
@@ -1217,6 +1297,9 @@ Modo misolidio riportato a Do:
 Eolio
 ~~~~~
 
+.. index::
+   single: Eolio
+
 L'Eolio, la scala minore naturale, presenta terza, sesta e settima minori, creando l'assetto minore più neutro e introspettivo: stabile, ma con poca spinta verso la tonica. 
 
 .. image:: 
@@ -1245,6 +1328,9 @@ Modo eolio riportato a Do:
 
 Locrio
 ~~~~~~
+
+.. index::
+   single: Locrio
 
 Il Locrio, infine, include una quinta diminuita, che rende il centro estremamente fragile.
 
@@ -1385,6 +1471,9 @@ E il paesaggio, alla fine, è sempre il suono.
 Scale simmetriche e sintetiche
 ------------------------------
 
+.. index::
+   single: Scala simmetrica
+
 Quando si esce dal territorio “diatonico” (maggiore, minore, modi) si incontra una famiglia di scale che sembrano nate più da una geometria che da una tonalità. In genere vengono chiamate **simmetriche** e, più in generale, **sintetiche**.
 
 “Sintetiche” qui non vuol dire artificiali in senso negativo... vuol dire costruite per progetto: scelte di intervalli pensate per produrre un colore preciso, spesso senza l'idea di una tonalità stabile come nella musica tradizionale.
@@ -1403,6 +1492,11 @@ Nel jazz questa ambiguità è preziosa: non serve per “stabilire una tonalità
 
 Scala a toni interi (esatonale)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Scala a toni interi
+   see: Esatonale; Scala a toni interi
+   see: Toni interi; Scala a toni interi
 
 È costruita solo con toni interi quindi ha 6 note.
 
@@ -1430,6 +1524,10 @@ Contiene naturalmente l'idea di accordo aumentato e tende a evocare alterazioni 
 
 Scala diminuita (ottatonica)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. index::
+   single: Scala diminuita
+   see: Ottatonica; Scala diminuita
 
 Ha 8 note ed è costruita alternando semitoni e toni... oppure toni e semitoni. 
 

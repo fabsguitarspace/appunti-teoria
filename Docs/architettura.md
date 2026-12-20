@@ -3,7 +3,7 @@
 ## Fonti e flusso
 
 - `README.md`: identità e indirizzo pubblico dichiarato.
-- `src/docs/index.rst`: ordine del percorso e toctree con profondità 3.
+- `src/docs/index.rst`: ordine del percorso e toctree con profondità 3; in fondo `glossario`, `genindex` (indice analitico, dal 20 dicembre 2026, ADR 0007) e `note-di-rilascio`.
 - `src/docs/*.rst`: contenuti didattici reStructuredText.
 - `src/docs/conf.py`: Sphinx, lingua italiana, versione 1.0 più patch automatica (`versione_git.py`), tema Shibuya, CSS personalizzato, navigazione tra i progetti e LuaLaTeX.
 - `src/docs/_static/custom.css`: presentazione; `_static/music`: risorse musicali utilizzate dalle pagine. In modalità scura `custom.css` inverte i colori degli spartiti (SVG di LilyPond, inchiostro nero su sfondo trasparente). `_static/menu-laterale.js` (caricato senza `defer`, identico nei quattro volumi) aggiunge nell'intestazione il pulsante che chiude e riapre la barra di navigazione a sinistra da 768px in su; la scelta è in `localStorage` (`appunti-menu-laterale`) e lo stile in `custom.css`. `_static/link-youtube.js` (caricato con `defer`, identico nei quattro volumi) apre in una nuova scheda (`target="_blank"`, `rel="noopener noreferrer"`) ogni link a youtube.com o youtu.be: ascolti, canale nell'intestazione e link nel testo. Richiesto dall'utente il 26 novembre 2026; reStructuredText non permette di indicare il target dei link.
