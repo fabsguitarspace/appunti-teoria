@@ -54,6 +54,7 @@ I sorgenti prevalgono sulla KB. Dopo cambiamenti rilevanti aggiornare evidenze e
 
 - [ADR 0004 — Libreria musicale comune ai tre progetti](adr/0004-libreria-musicale-comune.md) — Accettato, 2026-11-11. Copia comune con appunti-repertorio e il progetto fratello; migrazione non avviata. I numeri 0002–0003 sono usati solo in appunti-repertorio.
 - [ADR 0006 — Piano elettrico al posto della chitarra negli esempi audio](adr/0006-piano-elettrico-negli-esempi-audio.md) — Accettato, 2026-11-24. Copia comune ai tre volumi (in Teoria il numero 0005 non è usato): soundfont predefinito `AppuntiEPiano.sf2` (piano elettrico originale in FM, variante morbida) generato dalla libreria appunti-musica; tutti gli MP3 ricompilati.
+- [ADR 0007 — Apparati del volume](adr/0007-apparati-del-volume.md) — Accettato, 2026-12-20. Voci mancanti nel glossario, indice analitico dei concetti con marcatori nei capitoli, pagina «Per approfondire» con le sole opere citate, rimandi agli ascolti di Storia nel capitolo 13; nessuna pagina di ascolti. Ordine: rimandi a Storia, glossario, indice, Per approfondire. Rimandi a Storia attuati il 20 dicembre 2026 (capitolo 13, 13 collegamenti agli ascolti di Storia per i dieci autori).
 
 - [Ristrutturazione editoriale e scrittura assistita](analisi/003-ristrutturazione-editoriale.md) — proposta aperta; i capitoli mancanti sono ipotesi.
 
@@ -84,3 +85,5 @@ Il nuovo capitolo `src/docs/12-ritmo-sviluppo.rst` precede le letture conclusive
 - [Fase B: strutture e pentatoniche](../../appunti-pratica/Docs/analisi/022-strutture-melodiche-revisione-integrata.md) — 14 novembre 2026, classificazione ricavata da J. Bergonzi, *Inside Improvisation* voll. 1–2: definizione generale e cinque pentatoniche alterate in `4-scale.rst`, tre segmenti dell'accordo di tredicesima e note da trattare in `5-accordi.rst`, scelta della pentatonica sull'accordo e note comuni in `10-armonia-non-funzionale.rst`. Aggiunto poi in `4-scale.rst` il rimando alla nuova pagina Pentatoniche di Pratica.
 
 - [Ritmo melodico](../../appunti-pratica/Docs/analisi/025-ritmo-melodico.md) — 22 novembre 2026, nuova pagina di Pratica e strumento Ritmi ispirati a J. Bergonzi, *Inside Improvisation* vol. 4: in `12-ritmo-sviluppo.rst` due rimandi (spostamento ritmico, «Dall'analisi alla pratica»); nel glossario le voci emiolia, poliritmia e spostamento ritmico. Sul ramo `ritmo-melodico`, da approvare.
+
+- [Apparati del volume](analisi/013-apparati-del-volume.md) — glossario, indice analitico, fonti, ascolti e collegamenti con Storia; accettata il 20 dicembre 2026, collegata all'ADR 0007.

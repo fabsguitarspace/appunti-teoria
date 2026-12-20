@@ -48,6 +48,8 @@ Nell’esercizio 02 Sol♯–Si–Re–Fa, sopra Mi, diventa 3–5–♭7–♭9
 
 Riprendi :doc:`5-accordi`, :doc:`7-armonia-cromatica`, :doc:`8-armonia-diminuita`. Continua con `Ascolti e studi del percorso Django Reinhardt in Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/django.html>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Nuages <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/03-swing-amplificazione.html#ascolto-nuages>`__ (capitolo 3) e `Anouman <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/04-bebop-dopoguerra.html#ascolto-anouman>`__ (capitolo 4).
+
 .. _autore-christian:
 
 Charlie Christian
@@ -65,6 +67,8 @@ Nell’esercizio 03 il Fa è terza di Dm7 e settima di G7. Il Si della dominante
 **Verifica all’ascolto e sullo strumento:** Riduci il II–V–I a Fa–Fa–Mi, poi reinserisci le note intermedie. Confronta un riff trasposto meccanicamente e uno adattato alla qualità degli accordi.
 
 Riprendi :doc:`6-armonia-funzionale`, :doc:`12-ritmo-sviluppo`. Continua con `Ascolti e studi del percorso Charlie Christian in Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/christian.html>`_.
+
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Seven Come Eleven <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/03-swing-amplificazione.html#ascolto-seven>`__ (capitolo 3) e `Solo Flight <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/03-swing-amplificazione.html#ascolto-solo-flight>`__ (capitolo 3).
 
 .. _autore-wes:
 
@@ -84,6 +88,8 @@ Nell’esercizio 02 le due altezze di ogni ottava distano dodici semitoni e hann
 
 Riprendi :doc:`3-intervalli`, :doc:`5-accordi`, :doc:`12-ritmo-sviluppo`. Continua con `Ascolti e studi del percorso Wes Montgomery in Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/wes.html>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `West Coast Blues <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/05-modernita-plurali.html#ascolto-west-coast>`__ (capitolo 5).
+
 .. _autore-hall:
 
 Jim Hall
@@ -101,6 +107,8 @@ Nell’esercizio 03 Do–Fa e Re–Fa arrivano a Si–Fa sopra G7; poi il Fa sce
 **Verifica all’ascolto e sullo strumento:** Canta la voce alta e suona la bassa, poi inverti i ruoli. Nella frase ritmica mantieni le note uguali e sposta soltanto l’inizio: valuta se resta riconoscibile.
 
 Riprendi :doc:`6-armonia-funzionale`, :doc:`10-armonia-non-funzionale`, :doc:`12-ritmo-sviluppo`. Continua con `Ascolti e studi del percorso Jim Hall in Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/hall.html>`_.
+
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Without a Song <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/05-modernita-plurali.html#ascolto-without-song>`__ (capitolo 5) e `Alone Together <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/08-post-bop-acustica.html#ascolto-alone-together>`__ (capitolo 8).
 
 .. _autore-metheny:
 
@@ -120,6 +128,8 @@ Nell’esercizio 02 Mi–Sol–Si–Re su Re dà 9–11–13–1. Il Fa dell’a
 
 Riprendi :doc:`4-scale`, :doc:`10-armonia-non-funzionale`, :doc:`12-ritmo-sviluppo`. Continua con `Ascolti e studi del percorso Pat Metheny in Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/metheny.html>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Are You Going with Me? <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/06-elettricita-espansa.html#ascolto-going-with-me>`__ (capitolo 6).
+
 .. _autore-pass:
 
 Joe Pass
@@ -137,6 +147,8 @@ Nell’esercizio 04 il basso si muove in quarti, le due voci superiori in minime
 **Verifica all’ascolto e sullo strumento:** Riduci il passaggio a due voci: basso e canto. Aggiungi solo dopo la voce interna, osservando quali note possono continuare a risuonare fra due attacchi del basso.
 
 Riprendi :doc:`5-accordi`, :doc:`6-armonia-funzionale`, :doc:`12-ritmo-sviluppo`. Continua con `Ascolti e studi del percorso Joe Pass in Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/pass.html>`_.
+
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Cherokee <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/08-post-bop-acustica.html#ascolto-cherokee>`__ (capitolo 8).
 
 .. _autore-benson:
 
@@ -156,6 +168,8 @@ Nell’esercizio 01 Mi♭ e Mi naturale su C7 distinguono terza blues e terza ma
 
 Riprendi :doc:`6-armonia-funzionale`, :doc:`10-armonia-non-funzionale`, :doc:`12-ritmo-sviluppo`. Continua con `Ascolti e studi del percorso George Benson in Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/benson.html>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `The Sweet Alice Blues <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/05-modernita-plurali.html#ascolto-sweet-alice>`__ (capitolo 5).
+
 .. _autore-martino:
 
 Pat Martino
@@ -173,6 +187,8 @@ Nell’esercizio 02 Re–Fa–La–Do sopra G7 dà 5–♭7–9–11 e non conti
 **Verifica all’ascolto e sullo strumento:** Suona Dm7 prima su basso Re e poi su basso Sol. Mantieni le altezze e ricalcola i gradi; aggiungi Si e ascolta che cosa rende udibile la dominante. Confronta poi La♭–Si–Mi♭, senza mescolare le due scelte automaticamente.
 
 Riprendi :doc:`4-scale`, :doc:`6-armonia-funzionale`, :doc:`7-armonia-cromatica`. Continua con `Ascolti e studi del percorso Pat Martino in Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/martino.html>`_.
+
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Impressions <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/08-post-bop-acustica.html#ascolto-impressions>`__ (capitolo 8).
 
 .. _autore-scofield:
 
@@ -192,6 +208,8 @@ Nell’esercizio 03 Mi–Sol–Si♭–Do su C7 diventa Fa–La♭–Si–Re♭ 
 
 Riprendi :doc:`7-armonia-cromatica`, :doc:`10-armonia-non-funzionale`, :doc:`12-ritmo-sviluppo`. Continua con `Ascolti e studi del percorso John Scofield in Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/scofield.html>`_.
 
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Decoy <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/06-elettricita-espansa.html#ascolto-decoy>`__ (capitolo 6).
+
 .. _autore-mclaughlin:
 
 John McLaughlin
@@ -209,6 +227,8 @@ Nell’esercizio 04 tre sedicesimi si ripetono per tre battute di 4/4: 48 suddiv
 **Verifica all’ascolto e sullo strumento:** Suona una sola altezza e confronta accenti ogni tre sedicesimi in 4/4 e una battuta di 7/8. Poi aggiungi Re–Mi♭–Fa e ascolta separatamente l’effetto del colore modale e del metro.
 
 Riprendi :doc:`4-scale`, :doc:`10-armonia-non-funzionale`, :doc:`12-ritmo-sviluppo`. Continua con `Ascolti e studi del percorso John McLaughlin in Pratica <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/mclaughlin.html>`_.
+
+Per il contesto storico ascolta, negli Appunti di Storia della Chitarra Jazz, `Emergency! <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/06-elettricita-espansa.html#ascolto-emergency>`__ (capitolo 6).
 
 Confrontare senza uniformare
 ----------------------------
