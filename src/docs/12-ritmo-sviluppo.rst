@@ -87,6 +87,7 @@ Spostamento ritmico e gruppi di tre
 
 .. index::
    single: Spostamento ritmico
+   single: Emiolia
 
 Spostare una cellula di una croma conserva il disegno interno, ma cambia
 la sua relazione con il metro. Puoi riconoscerla dalla successione delle

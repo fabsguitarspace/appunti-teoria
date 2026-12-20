@@ -61,7 +61,7 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Voicing a quattro voci ottenuto abbassando di un'ottava la terza voce dall'alto di un accordo in posizione stretta; sulla chitarra separa il basso dalle voci superiori con una corda muta. In Pratica: `Quattro voci: drop 2, drop 3, drop 2 e 4 <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#voicing-drop>`__.
 
    Emiolia
-      Figura di tre unità che si ripete sopra un metro di due o di quattro, spostando gli accenti rispetto alle battute: un ciclo di tre semiminime sopra il 4/4 torna sull'uno dopo tre battute (:doc:`12-ritmo-sviluppo`).
+      Figura di tre unità che si ripete sopra un metro di due o di quattro, spostando gli accenti rispetto alle battute: un ciclo di tre semiminime sopra il 4/4 torna sull'uno dopo tre battute. Il capitolo :doc:`12-ritmo-sviluppo` la tratta come ciclo continuo di tre, con accenti ogni tre crome, nella sezione «Spostamento ritmico e gruppi di tre». In Pratica: `Cicli che attraversano la stanghetta <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/ritmo-melodico.html#ritmo-cicli>`__.
 
    Enarmonia
       Due nomi per la stessa altezza nel temperamento equabile, come Fa♯ e Sol♭. Il nome dipende dalla funzione della nota.
@@ -181,7 +181,7 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       La stessa cellula fatta cominciare in un altro punto della battuta: il disegno interno resta, cambia il rapporto con il metro (:doc:`12-ritmo-sviluppo`).
 
    Struttura superiore
-      Triade maggiore suonata sopra una nota guida, che porta le tensioni dell'accordo (*upper structure*): Re maggiore sopra il Si♭ dà C13(♯11).
+      Triade maggiore suonata sopra una nota guida, che porta le tensioni dell'accordo (*upper structure*): Re maggiore sopra il Si♭ dà C13(♯11) (:doc:`10-armonia-non-funzionale`). In Pratica: `Strutture superiori <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#strutture-superiori>`__.
 
    Suddivisione
       Articolazione della pulsazione in parti: due crome, quattro semicrome o una terzina di crome dentro una semiminima (:doc:`12-ritmo-sviluppo`).
@@ -199,7 +199,7 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Breve messa in rilievo di un grado attraverso la sua dominante, senza un vero cambio di centro (:doc:`6-armonia-funzionale`).
 
    Triadi strette e late
-      Triadi usate come voicing: strette se le tre note stanno dentro un'ottava, su tre corde vicine; late (dette anche a parti late, *spread*) se la voce centrale scende di un'ottava e fra le due voci gravi resta una corda.
+      Triadi usate come voicing: strette se le tre note stanno dentro un'ottava, su tre corde vicine; late (dette anche a parti late, *spread*) se la voce centrale scende di un'ottava e fra le due voci gravi resta una corda (:doc:`5-accordi`). In Pratica: `Triadi strette e late <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#voicing-triadi>`__.
 
    Tritono
       Intervallo di sei semitoni, quarta aumentata o quinta diminuita. Fra terza e settima di un accordo di dominante crea la spinta verso la risoluzione.
@@ -217,4 +217,4 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Disposizione concreta delle note di un accordo: quali note, in che ordine, su quali corde. In Pratica: `Le famiglie di voicing <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#famiglie-voicing>`__.
 
    Voicing per quarte
-      Voicing con le note sovrapposte per quarte giuste invece che per terze (detto anche quartale); la forma «So What» aggiunge in cima una terza maggiore: Do Fa Si♭ Mi♭ Sol su Cm7.
+      Voicing con le note sovrapposte per quarte giuste invece che per terze (detto anche quartale); la forma «So What» aggiunge in cima una terza maggiore: Do Fa Si♭ Mi♭ Sol su Cm7 (:doc:`10-armonia-non-funzionale`). In Pratica: `Voicing per quarte <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#voicing-quarte>`__.
