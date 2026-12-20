@@ -11,6 +11,7 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 20 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- Glossario: quattordici voci (fra cui drop 2, nota al canto, shell voicing, lick) rimandano alla sezione degli Appunti di Pratica che le spiega sulla chitarra.
 - Nuova pagina: :doc:`per-approfondire`. I libri e le risorse in rete citati nei capitoli, raccolti in un solo posto, ciascuno con il capitolo che lo richiama.
 - Nuova pagina: :ref:`genindex`. L'indice analitico dei concetti, da «Accento» a «Vamp», con il rimando al punto del capitolo in cui ciascuno è spiegato e alle voci del glossario. Nel PDF l'indice è stampato in fondo al volume, con i numeri di pagina.
 - :doc:`glossario`: diciassette voci nuove, fra cui le tre scale minori, la scala a toni interi e quella diminuita, il circolo delle quinte e i termini del ritmo (pulsazione, suddivisione, metro, *groove*, polimetria, modulazione metrica).

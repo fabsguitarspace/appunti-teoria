@@ -19,7 +19,7 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Diesis o bemolle scritti all'inizio del pentagramma e validi per tutto il brano. La stessa armatura serve una tonalità maggiore e la sua relativa minore.
 
    Arpeggio
-      Le note di un accordo suonate una dopo l'altra invece che insieme.
+      Le note di un accordo suonate una dopo l'altra invece che insieme. In Pratica: `Arpeggi <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/5-arpeggi.html>`__.
 
    Backdoor
       Cadenza IVm7 – ♭VII7 – I, che torna alla tonica senza passare dal V7: Fm7 – B♭7 – Cmaj7 (:doc:`7-armonia-cromatica`).
@@ -37,7 +37,7 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Disposizione ordinata delle tonalità in cui ogni centro dista una quinta giusta dal precedente; percorso nel verso opposto diventa il circolo delle quarte (:doc:`4-scale`).
 
    Cluster
-      Voicing con almeno due voci vicine a distanza di seconda (voicing a grappolo): Sol Re Mi Si su Do è un Cmaj9 a grappolo.
+      Voicing con almeno due voci vicine a distanza di seconda (voicing a grappolo): Sol Re Mi Si su Do è un Cmaj9 a grappolo. In Pratica: `Cluster <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#voicing-cluster>`__.
 
    Cromatico
       Che usa note estranee alla scala di riferimento, spesso per avvicinarsi di semitono a una nota bersaglio.
@@ -52,13 +52,13 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Accordo di settima di dominante che risolve su un accordo diatonico diverso dal I: A7 → Dm7 in Do, indicato V7/II (:doc:`7-armonia-cromatica`).
 
    Drop 2
-      Voicing a quattro voci ottenuto abbassando di un'ottava la seconda voce dall'alto di un accordo in posizione stretta; il più usato in chord melody sulle corde alte.
+      Voicing a quattro voci ottenuto abbassando di un'ottava la seconda voce dall'alto di un accordo in posizione stretta; il più usato in chord melody sulle corde alte. In Pratica: `Quattro voci: drop 2, drop 3, drop 2 e 4 <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#voicing-drop>`__.
 
    Drop 2 e 4
-      Voicing a quattro voci ottenuto abbassando di un'ottava la seconda e la quarta voce dall'alto di un accordo in posizione stretta (*drop 2&4*); sulla chitarra lascia due corde mute ed è molto aperto.
+      Voicing a quattro voci ottenuto abbassando di un'ottava la seconda e la quarta voce dall'alto di un accordo in posizione stretta (*drop 2&4*); sulla chitarra lascia due corde mute ed è molto aperto. In Pratica: `Quattro voci: drop 2, drop 3, drop 2 e 4 <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#voicing-drop>`__.
 
    Drop 3
-      Voicing a quattro voci ottenuto abbassando di un'ottava la terza voce dall'alto di un accordo in posizione stretta; sulla chitarra separa il basso dalle voci superiori con una corda muta.
+      Voicing a quattro voci ottenuto abbassando di un'ottava la terza voce dall'alto di un accordo in posizione stretta; sulla chitarra separa il basso dalle voci superiori con una corda muta. In Pratica: `Quattro voci: drop 2, drop 3, drop 2 e 4 <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#voicing-drop>`__.
 
    Emiolia
       Figura di tre unità che si ripete sopra un metro di due o di quattro, spostando gli accenti rispetto alle battute: un ciclo di tre semiminime sopra il 4/4 torna sull'uno dopo tre battute (:doc:`12-ritmo-sviluppo`).
@@ -67,10 +67,10 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Due nomi per la stessa altezza nel temperamento equabile, come Fa♯ e Sol♭. Il nome dipende dalla funzione della nota.
 
    Enclosure
-      Figura che circonda una nota bersaglio da sopra e da sotto prima di raggiungerla: Fa – Re♯ – Mi.
+      Figura che circonda una nota bersaglio da sopra e da sotto prima di raggiungerla: Fa – Re♯ – Mi. In Pratica: `Avvicinare un bersaglio <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/8-licks.html#avvicinare-un-bersaglio>`__.
 
    Escape
-      Nel lessico della tecnica di pennata, il momento in cui il plettro esce dal piano delle corde e può cambiare corda senza urtarle (USX: uscita sulla pennata in su).
+      Nel lessico della tecnica di pennata, il momento in cui il plettro esce dal piano delle corde e può cambiare corda senza urtarle (USX: uscita sulla pennata in su). In Pratica: `Downward pickslanting <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/2-basi.html#downward-pickslanting>`__.
 
    Estensioni
       Note oltre la settima: nona, undicesima, tredicesima, naturali o alterate.
@@ -82,7 +82,7 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Prestito di accordi da un modo con la stessa tonica, per esempio Fm7 o A♭maj7 in Do maggiore (:doc:`7-armonia-cromatica`).
 
    Lick
-      Breve frase melodica riconoscibile, da studiare, trasporre e trasformare.
+      Breve frase melodica riconoscibile, da studiare, trasporre e trasformare. In Pratica: `Licks <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/8-licks.html>`__.
 
    Metro
       Organizzazione delle durate in battute: in 4/4 ogni battuta contiene quattro semiminime. Gli accenti possono coincidere con il metro o contrastarlo (:doc:`12-ritmo-sviluppo`).
@@ -106,7 +106,7 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Cambio di tempo in cui una durata del tempo precedente diventa l'unità del nuovo; va detto quali due valori si equivalgono (:doc:`12-ritmo-sviluppo`).
 
    Nota al canto
-      La nota più acuta di un voicing, quella che l'ascoltatore segue come melodia; nel chord melody si parte da lei.
+      La nota più acuta di un voicing, quella che l'ascoltatore segue come melodia; nel chord melody si parte da lei. In Pratica: `Voicing per il chord melody <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#chord-melody-voicings>`__.
 
    Nota di avvicinamento
       Nota cromatica che punta a un bersaglio della scala o dell'accordo: il suo senso sta nella direzione (in inglese *approach note*) (:doc:`4-scale`).
@@ -154,7 +154,7 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Scala di sei note costruita solo con toni interi, detta anche esatonale: Do Re Mi Fa♯ Sol♯ La♯. Ne esistono solo due collezioni (:doc:`4-scale`).
 
    Scala bebop
-      Scala di sette suoni con una nota cromatica aggiunta, per far cadere le note dell'accordo sui movimenti in una linea di ottavi.
+      Scala di sette suoni con una nota cromatica aggiunta, per far cadere le note dell'accordo sui movimenti in una linea di ottavi. In Pratica: `Scale bebop <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/4-scale.html#scale-bebop>`__.
 
    Scala diminuita
       Scala simmetrica di otto note, detta anche ottatonica, che alterna toni e semitoni: forma tono-semitono e forma semitono-tono. Ne esistono tre collezioni (:doc:`4-scale`, :doc:`8-armonia-diminuita`).
@@ -163,10 +163,10 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Nota a un semitono sotto la tonica (Si in Do), che tende a salire. Nell'accordo di dominante è la terza.
 
    Senza fondamentale
-      Voicing che lascia la fondamentale al basso dell'insieme e usa terza e settima più due colori fra quinta, nona e tredicesima, con una nota guida al basso (*rootless*): Mi Si Re Sol su un Do al basso è Cmaj9.
+      Voicing che lascia la fondamentale al basso dell'insieme e usa terza e settima più due colori fra quinta, nona e tredicesima, con una nota guida al basso (*rootless*): Mi Si Re Sol su un Do al basso è Cmaj9. In Pratica: `Voicing senza fondamentale <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#voicing-senza-fondamentale>`__.
 
    Shell voicing
-      Voicing ridotto a tre note, di solito fondamentale, terza e settima, che lascia spazio a melodia e basso.
+      Voicing ridotto a tre note, di solito fondamentale, terza e settima, che lascia spazio a melodia e basso. In Pratica: `Shell voicings <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#shell-voicings>`__.
 
    Side-slip
       Spostamento temporaneo di un'idea, spesso di un semitono, prima di rientrare nel contesto di partenza (:doc:`10-armonia-non-funzionale`).
@@ -205,7 +205,7 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Intervallo di sei semitoni, quarta aumentata o quinta diminuita. Fra terza e settima di un accordo di dominante crea la spinta verso la risoluzione.
 
    Turnaround
-      Breve giro che riporta all'inizio di una sezione o della forma, come I – VI – II – V.
+      Breve giro che riporta all'inizio di una sezione o della forma, come I – VI – II – V. In Pratica: `Turnaround: preparare il giro successivo <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/7-progressioni.html#progressioni-turnaround>`__.
 
    Vamp
       Breve figura ripetuta, ritmica e armonica, che crea un ciclo anziché una cadenza (:doc:`10-armonia-non-funzionale`).
@@ -214,7 +214,7 @@ I termini usati nei due volumi, Teoria e Pratica, in ordine alfabetico. Ogni voc
       Il modo in cui ogni voce passa da un accordo al successivo; si cerca di muovere le voci il meno possibile.
 
    Voicing
-      Disposizione concreta delle note di un accordo: quali note, in che ordine, su quali corde.
+      Disposizione concreta delle note di un accordo: quali note, in che ordine, su quali corde. In Pratica: `Le famiglie di voicing <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/6-accordi.html#famiglie-voicing>`__.
 
    Voicing per quarte
       Voicing con le note sovrapposte per quarte giuste invece che per terze (detto anche quartale); la forma «So What» aggiunge in cima una terza maggiore: Do Fa Si♭ Mi♭ Sol su Cm7.
