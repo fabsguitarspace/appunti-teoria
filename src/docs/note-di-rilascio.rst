@@ -11,6 +11,7 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 20 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- :doc:`glossario`: diciassette voci nuove, fra cui le tre scale minori, la scala a toni interi e quella diminuita, il circolo delle quinte e i termini del ritmo (pulsazione, suddivisione, metro, *groove*, polimetria, modulazione metrica).
 - :doc:`13-percorsi-autore`: ogni percorso d'autore rimanda ora agli ascolti dello stesso musicista negli `Appunti di Storia della Chitarra Jazz <https://appunti-di-storia-della-chitarra-jazz.readthedocs.io>`__, per ascoltare le sue incisioni nel loro contesto.
 
 7 dicembre 2026

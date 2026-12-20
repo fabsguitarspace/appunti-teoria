@@ -32,7 +32,7 @@ Mantenere lo stato attuale lascerebbe il lettore senza un modo di ritrovare un c
 
 **A2 — Glossario.** Si aggiungono le voci per i termini spiegati in un capitolo e usati in più punti che oggi mancano. Fra i candidati: minore naturale, minore armonica, note di avvicinamento, note di passaggio, ostinato, parallelismo, poli-pentatonica, pulsazione, suddivisione, *groove*, polimetria, modulazione metrica. L'elenco definitivo si approva con la proposta.
 
-Le nuove voci hanno la stessa forma delle esistenti: definizione breve, esempio in Do dove serve, rimando `:doc:` al capitolo. I `:term:` nei capitoli (A3) non si introducono ora; se ne riparla dopo l'indice.
+Le nuove voci hanno la stessa forma delle esistenti: definizione breve, esempio in Do dove serve, rimando `:doc:` al capitolo. I `:term:` nei capitoli (A3) non si introducono ora; se ne riparla dopo l'indice. *Attuato il 2026-12-20:* 17 voci (da 54 a 71): minore naturale, armonica e melodica, scala a toni interi, scala diminuita, circolo delle quinte, sus, nota di avvicinamento, nota di passaggio, ostinato, parallelismo, pulsazione, suddivisione, metro, *groove*, polimetria, modulazione metrica. Esclusi i termini di base (intervallo, semitono, grado, triade, tonica, tonalità), che il glossario non ha mai incluso, i singoli modi (coperti da «Modo») e II–V–I (in «Cadenza»).
 
 **B3 — Indice analitico.** Si aggiungono marcatori `.. index::` nel punto in cui ciascun concetto è definito o trattato per esteso. Sono da 100 a 150 concetti, con rinvii `see:` per sinonimi e termini inglesi. Il `genindex` entra nel toctree subito prima di `note-di-rilascio`.
 
